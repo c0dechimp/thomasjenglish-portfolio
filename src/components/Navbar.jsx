@@ -25,9 +25,12 @@ export function Navbar() {
     <>
       <nav className={`navbar${scrolled ? ' navbar--scrolled' : ''}`}>
         <div className="navbar__inner">
-          <a href="#" className="navbar__logo" aria-label="Home">
-            <ArchLogo size={36} />
-          </a>
+          <div className="navbar__logo-group">
+            <a href="#" className="navbar__logo" aria-label="Home">
+              <ArchLogo size={36} />
+            </a>
+            <div className="navbar__divider" />
+          </div>
 
           <ul className="navbar__links">
             {NAV_LINKS.map(({ label, href }) => (

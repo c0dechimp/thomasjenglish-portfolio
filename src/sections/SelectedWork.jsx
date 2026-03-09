@@ -6,7 +6,7 @@ export function SelectedWork() {
   return (
     <section className="section" id="work">
       <div className="container">
-        <SectionHeader title="Selected Work" />
+        <SectionHeader title="Selected Work" number="01" />
         <div className="grid grid--2">
           {works.map((work, i) => (
             <ClipCard

@@ -11,7 +11,7 @@
 }
 
 :root {
-  /* Colors */
+  /* Colors — red accent replacing gold */
   --color-bg: #0a0a0a;
   --color-bg-elevated: #111111;
   --color-card-bg: #141414;
@@ -19,29 +19,38 @@
   --color-text: #ffffff;
   --color-text-muted: #999999;
   --color-text-dim: #666666;
-  --color-accent: #C9A84C;
-  --color-accent-hover: #d4b65e;
-  --color-accent-glow: rgba(201, 168, 76, 0.25);
+  --color-accent: #C1392B;
+  --color-accent-hover: #D64933;
+  --color-accent-glow: rgba(193, 57, 43, 0.25);
   --color-border: #222222;
-  --color-border-hover: rgba(201, 168, 76, 0.3);
+  --color-border-hover: rgba(193, 57, 43, 0.3);
 
-  /* Typography */
-  --font-heading: Helvetica, "Helvetica Neue", -apple-system,
-    BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --font-body: "Helvetica Neue", Helvetica, -apple-system,
-    BlinkMacSystemFont, "Segoe UI", sans-serif;
+  /* Typography — three-font system */
+  --font-sans: 'Inter', Helvetica, 'Helvetica Neue', -apple-system,
+    BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-display: 'Joschmi', sans-serif;
+  --font-mono: 'Space Mono', 'JetBrains Mono', 'Courier New', monospace;
+
+  /* Legacy aliases */
+  --font-heading: var(--font-sans);
+  --font-body: var(--font-sans);
 
   --fs-hero: clamp(2.5rem, 5vw, 4.5rem);
-  --fs-hero-sub: clamp(1rem, 1.8vw, 1.375rem);
+  --fs-hero-name: clamp(5rem, 10vw, 9rem);
+  --fs-hero-pre: clamp(1.25rem, 2vw, 2rem);
+  --fs-hero-sub: clamp(0.875rem, 1.2vw, 1rem);
   --fs-h2: clamp(2rem, 3.5vw, 3rem);
   --fs-h3: clamp(1.25rem, 2vw, 1.5rem);
   --fs-body: clamp(1rem, 1.2vw, 1.125rem);
   --fs-small: 0.875rem;
   --fs-stat: clamp(2.5rem, 5vw, 4rem);
+  --fs-section-number: clamp(8rem, 18vw, 18rem);
 
   --lh-body: 1.65;
   --lh-heading: 1.15;
 
+  --fw-bold: 700;
+  --fw-semibold: 600;
   --fw-medium: 500;
   --fw-regular: 400;
   --fw-light: 300;
@@ -65,8 +74,21 @@ html {
   -moz-osx-font-smoothing: grayscale;
 }
 
+/* Film grain noise texture overlay */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  pointer-events: none;
+  opacity: 0.06;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 256px 256px;
+}
+
 body {
-  font-family: var(--font-body);
+  font-family: var(--font-sans);
   font-size: var(--fs-body);
   font-weight: var(--fw-light);
   line-height: var(--lh-body);
@@ -80,7 +102,7 @@ body.modal-open {
 }
 
 h1, h2, h3, h4, h5, h6 {
-  font-family: var(--font-heading);
+  font-family: var(--font-sans);
   font-weight: var(--fw-medium);
   line-height: var(--lh-heading);
   letter-spacing: -0.02em;
@@ -103,7 +125,7 @@ img {
 }
 
 button {
-  font-family: var(--font-body);
+  font-family: var(--font-sans);
   cursor: pointer;
   border: none;
   background: none;

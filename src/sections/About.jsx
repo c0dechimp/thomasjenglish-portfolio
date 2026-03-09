@@ -10,7 +10,7 @@ export function About() {
   return (
     <section className="section" id="about">
       <div className="container">
-        <SectionHeader title="About" />
+        <SectionHeader title="About" number="05" />
         <div className="about__content">
           <div className="about__text animate-fade-up" ref={textRef}>
             {/* PLACEHOLDER: Replace these paragraphs with your real bio */}

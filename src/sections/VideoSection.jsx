@@ -26,7 +26,7 @@ export function VideoSection() {
   return (
     <section className="section" id="video">
       <div className="container">
-        <SectionHeader title="Video" />
+        <SectionHeader title="Video" number="03" />
         <div className="grid grid--2">
           {videos.map((video, i) => (
             <AnimatedVideoCard key={video.id} video={video} index={i} />

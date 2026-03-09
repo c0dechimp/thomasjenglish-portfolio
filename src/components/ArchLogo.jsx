@@ -10,58 +10,22 @@ export function ArchLogo({ size = 40, className = '', opacity = 1 }) {
       style={{ opacity }}
       aria-hidden="true"
     >
-      {/* Outer arch — inverted U with straight vertical sides */}
+      {/* Outer arch — filled walls with visual weight */}
       <path
-        d="M 140 400 V 180 A 116 116 0 0 1 372 180 V 400"
-        stroke="currentColor"
-        strokeWidth="8"
-        strokeLinecap="square"
+        d="M 130 410 L 130 195 A 126 126 0 0 1 382 195 L 382 410 L 350 410 L 350 195 A 94 94 0 0 0 162 195 L 162 410 Z"
+        fill="currentColor"
       />
-      {/* Inner arch — concentric, smaller radius */}
+      {/* Inner arch — doorway creating double-arch effect */}
       <path
-        d="M 185 400 V 200 A 71 71 0 0 1 327 200 V 400"
-        stroke="currentColor"
-        strokeWidth="8"
-        strokeLinecap="square"
+        d="M 195 410 L 195 230 A 61 61 0 0 1 317 230 L 317 410 L 295 410 L 295 230 A 39 39 0 0 0 217 230 L 217 410 Z"
+        fill="currentColor"
       />
-      {/* Crossbar — horizontal lintel at midpoint, echoes the letter "T" */}
-      <line
-        x1="140"
-        y1="290"
-        x2="372"
-        y2="290"
-        stroke="currentColor"
-        strokeWidth="8"
-        strokeLinecap="square"
-      />
-      {/* Stepped base — three horizontal platforms */}
-      <line
-        x1="120"
-        y1="400"
-        x2="392"
-        y2="400"
-        stroke="currentColor"
-        strokeWidth="8"
-        strokeLinecap="square"
-      />
-      <line
-        x1="100"
-        y1="430"
-        x2="412"
-        y2="430"
-        stroke="currentColor"
-        strokeWidth="8"
-        strokeLinecap="square"
-      />
-      <line
-        x1="80"
-        y1="460"
-        x2="432"
-        y2="460"
-        stroke="currentColor"
-        strokeWidth="8"
-        strokeLinecap="square"
-      />
+      {/* Crossbar — horizontal lintel across the arch */}
+      <rect x="130" y="280" width="252" height="10" fill="currentColor" />
+      {/* Stepped base — three solid filled platforms */}
+      <rect x="115" y="410" width="282" height="14" fill="currentColor" />
+      <rect x="95" y="434" width="322" height="14" fill="currentColor" />
+      <rect x="75" y="458" width="362" height="14" fill="currentColor" />
     </svg>
   );
 }

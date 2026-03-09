@@ -6,7 +6,7 @@ export function Essays() {
   return (
     <section className="section" id="essays">
       <div className="container">
-        <SectionHeader title="Essays & Analysis" />
+        <SectionHeader title="Essays & Analysis" number="02" />
         <div className="grid" style={{ gap: 'var(--grid-gap)' }}>
           {essays.map((essay, i) => (
             <ArticleCard

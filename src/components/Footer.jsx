@@ -1,11 +1,14 @@
 import { siteConfig } from '../data/siteConfig';
+import { ArchLogo } from './ArchLogo';
 
 export function Footer() {
   return (
     <footer className="footer">
       <div className="container">
         <div className="footer__inner">
-          <span className="footer__copyright">© 2026 {siteConfig.name}</span>
+          <div className="footer__logo">
+            <ArchLogo size={24} />
+          </div>
           <ul className="footer__links">
             <li>
               <a href={`mailto:${siteConfig.email}`}>Email</a>
@@ -31,6 +34,7 @@ export function Footer() {
               </a>
             </li>
           </ul>
+          <span className="footer__copyright">&copy; 2026 {siteConfig.name}</span>
         </div>
       </div>
     </footer>
