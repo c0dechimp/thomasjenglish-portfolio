@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <!-- Full arch logo: double concentric arch, crossbar, 3 stepped base platforms -->
+  <!-- Outer arch -->
+  <path d="M 140 400 V 180 A 116 116 0 0 1 372 180 V 400" stroke="white" stroke-width="8" stroke-linecap="square"/>
+  <!-- Inner arch -->
+  <path d="M 185 400 V 200 A 71 71 0 0 1 327 200 V 400" stroke="white" stroke-width="8" stroke-linecap="square"/>
+  <!-- Crossbar (lintel / T initial) -->
+  <line x1="140" y1="290" x2="372" y2="290" stroke="white" stroke-width="8" stroke-linecap="square"/>
+  <!-- Stepped base -->
+  <line x1="120" y1="400" x2="392" y2="400" stroke="white" stroke-width="8" stroke-linecap="square"/>
+  <line x1="100" y1="430" x2="412" y2="430" stroke="white" stroke-width="8" stroke-linecap="square"/>
+  <line x1="80" y1="460" x2="432" y2="460" stroke="white" stroke-width="8" stroke-linecap="square"/>
+</svg>

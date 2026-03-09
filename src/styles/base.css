@@ -1,0 +1,116 @@
+/* ========================================
+   BASE — Reset, Custom Properties, Typography
+   ======================================== */
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* Colors */
+  --color-bg: #0a0a0a;
+  --color-bg-elevated: #111111;
+  --color-card-bg: #141414;
+  --color-card-bg-hover: #1a1a1a;
+  --color-text: #ffffff;
+  --color-text-muted: #999999;
+  --color-text-dim: #666666;
+  --color-accent: #C9A84C;
+  --color-accent-hover: #d4b65e;
+  --color-accent-glow: rgba(201, 168, 76, 0.25);
+  --color-border: #222222;
+  --color-border-hover: rgba(201, 168, 76, 0.3);
+
+  /* Typography */
+  --font-heading: Helvetica, "Helvetica Neue", -apple-system,
+    BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-body: "Helvetica Neue", Helvetica, -apple-system,
+    BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --fs-hero: clamp(2.5rem, 5vw, 4.5rem);
+  --fs-hero-sub: clamp(1rem, 1.8vw, 1.375rem);
+  --fs-h2: clamp(2rem, 3.5vw, 3rem);
+  --fs-h3: clamp(1.25rem, 2vw, 1.5rem);
+  --fs-body: clamp(1rem, 1.2vw, 1.125rem);
+  --fs-small: 0.875rem;
+  --fs-stat: clamp(2.5rem, 5vw, 4rem);
+
+  --lh-body: 1.65;
+  --lh-heading: 1.15;
+
+  --fw-medium: 500;
+  --fw-regular: 400;
+  --fw-light: 300;
+
+  /* Layout */
+  --max-width: 1140px;
+  --section-padding: clamp(60px, 10vw, 120px);
+  --grid-gap: clamp(20px, 3vw, 32px);
+
+  /* Effects */
+  --transition-base: 0.3s ease;
+  --transition-slow: 0.6s ease-out;
+  --radius: 4px;
+  --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.3);
+  --shadow-card-hover: 0 8px 32px rgba(0, 0, 0, 0.5);
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: var(--fs-body);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-body);
+  color: var(--color-text);
+  background-color: var(--color-bg);
+  overflow-x: hidden;
+}
+
+body.modal-open {
+  overflow: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-heading);
+  letter-spacing: -0.02em;
+}
+
+a {
+  color: var(--color-accent);
+  text-decoration: none;
+  transition: color var(--transition-base);
+}
+
+a:hover {
+  color: var(--color-accent-hover);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+button {
+  font-family: var(--font-body);
+  cursor: pointer;
+  border: none;
+  background: none;
+  color: inherit;
+}
+
+::selection {
+  background: var(--color-accent);
+  color: var(--color-bg);
+}
